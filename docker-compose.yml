@@ -1,0 +1,9 @@
+services:
+  tiervibes:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tiervibes
+    ports:
+      - "8080:80"
+    restart: unless-stopped

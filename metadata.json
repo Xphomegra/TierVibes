@@ -1,0 +1,6 @@
+{
+  "name": "RankGrid",
+  "description": "Interactive tier list studio for ranking images and custom cards with drag-and-drop tiers, templates, and instant PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
